@@ -5,6 +5,7 @@
 **plánovaná agenda stretnutia:**
 1. rozdelenie práce na týždeň
 2. perzistencia (voľba databázy)
+3. roly členov tímu - rozdelenie
 
 **záver:**
 1. rozdelenie práce:
@@ -14,4 +15,9 @@
 
 2. perzistencia: 
 * rozprava o ukladaní údajov do DB alebo do súborov
+3. roly členov tímu:
+ * Daniel - práca
+ * Michal K. - implementácia
+ * Michal P. - komunikácia 
+ * Zuzana - dokumentácia 
 
