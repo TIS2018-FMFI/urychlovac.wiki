@@ -19,3 +19,5 @@ Informačný systém vo forme web stránky pre Tandetrónové laboratórium v Pi
 
 * [Zápisnica 28.10.2018](https://github.com/TIS2018-FMFI/urychlovac/wiki/Z%C3%A1pisnica-28.10.2018)
 
+* [Zápisnica 11.11.2018](https://github.com/TIS2018-FMFI/urychlovac/wiki/Z%C3%A1pisnica-11.11.2018)
+
