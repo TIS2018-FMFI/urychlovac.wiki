@@ -7,6 +7,8 @@
 2. rozdelenie ďalšej práce
 3. diskusia k technickým riešeniam
 
+
+**záver:**
 1. rekapitulácia stavu projektu
 * Uspesne sme si presli aktualny stav.
 2. rozdelenie ďalšej práce
