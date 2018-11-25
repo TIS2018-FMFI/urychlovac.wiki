@@ -13,7 +13,7 @@
 * Susan sme povedali najdôležitejšie informácie zo stretnutia
 2. rozdelenie ďalšej práce
 * Zuzana - výber knižnice na komunikáciu s frontendom cez Java SE, zapracovanie pripomienok ku GUI od zadavateľa
-* Michal K. - práca na implementácií/vytvorení class diagramu, preskumánie možností komunikácie s vákuovou mierkou, vytvorenie testovateľného prototypu kódu arduina
+* Michal K. - práca na implementácií/vytvorení class diagramu, preskúmanie možností komunikácie s vákuovou mierkou, vytvorenie testovateľného prototypu kódu arduina
 * Daniel - práca na písomnej časti návrhu
 * Michal P. - práca na písomnej časti návrhu, sprostredkovanie potrebnej komunikácie so zadavateľom
 3. diskusia k návrhu a technickým riešeniam
